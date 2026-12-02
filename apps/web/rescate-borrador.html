@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Rescate de borrador local · OpenProduction</title>
+  </head>
+  <body>
+    <main class="rescue-card">
+      <p class="rescue-eyebrow">OPENPRODUCTION · HERRAMIENTA LOCAL</p>
+      <h1>Rescate de borrador local</h1>
+      <p>Esta herramienta permite descargar una copia del borrador de recuperación que Casual Docs haya almacenado en este navegador. No aplica cambios a ningún documento de OpenProduction.</p>
+      <p class="rescue-caution">El snapshot del SDK no identifica su proyecto o documento de origen. La copia no se atribuirá al documento actualmente abierto.</p>
+      <button id="download-recovery" type="button">Descargar copia del borrador</button>
+      <p id="rescue-status" role="status" aria-live="polite">El almacén solo se consultará cuando pulses el botón.</p>
+    </main>
+    <script type="module" src="/src/rescate-borrador.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+.bible-view-switch { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+.bible-view-navigation { align-items:stretch; gap:24px; margin-top:2px; border-bottom:1px solid var(--line); }
+.bible-view-navigation>button { position:relative; display:inline-flex; align-items:center; min-height:44px; padding:8px 0; border:0; border-radius:0; background:transparent; color:var(--muted); font-family:inherit; font-size:14px; font-weight:400; line-height:1.35; text-align:left; cursor:pointer; }
+.bible-view-navigation>button:hover { color:var(--text); }
+.bible-view-navigation>button.is-active { color:var(--text); font-weight:600; }
+.bible-view-navigation>button.is-active::after { position:absolute; right:0; bottom:-1px; left:0; height:2px; background:var(--accent); content:""; }
+.bible-view-navigation>button:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.bible-wiki { display:grid; gap:14px; }
+.bible-wiki-toolbar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:12px 15px; border:1px solid var(--line); border-radius:8px; background:var(--panel); color:var(--muted); font-size:12px; }
+.bible-wiki-toolbar strong { color:var(--text); }
+.bible-wiki-filters { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(180px,.7fr); gap:14px; padding:14px; }
+.bible-wiki label { display:grid; min-width:0; gap:7px; color:var(--text); font-size:12px; }
+.bible-wiki-layout { display:grid; grid-template-columns:minmax(220px,.72fr) minmax(0,1.6fr); align-items:start; gap:14px; min-width:0; }
+.bible-wiki-list { display:grid; gap:5px; max-height:min(66vh,780px); overflow:auto; padding:9px; }
+.bible-wiki-identity { display:grid; gap:4px; width:100%; padding:11px 12px; border:1px solid transparent; border-radius:6px; background:transparent; color:var(--text); text-align:left; }
+.bible-wiki-identity:hover { border-color:var(--line); background:var(--panel-2); }
+.bible-wiki-identity.is-selected { border-color:color-mix(in srgb,var(--accent) 55%,var(--line)); background:color-mix(in srgb,var(--accent) 12%,var(--panel)); }
+.bible-wiki-identity span { color:var(--muted); font-size:11px; line-height:1.45; }
+.bible-wiki-card { display:grid; gap:16px; min-width:0; padding:18px; }
+.bible-wiki-card-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+.bible-wiki-card-heading h2 { margin:6px 0 0; color:var(--text); font-size:22px; }
+.bible-wiki-badges { display:flex; flex-wrap:wrap; gap:7px; }
+.bible-wiki-badges span,.bible-wiki-relation-title span { padding:4px 8px; border:1px solid var(--line); border-radius:999px; color:var(--muted); font-size:10px; }
+.bible-wiki-fields { display:grid; grid-template-columns:minmax(135px,.4fr) minmax(0,1fr); gap:10px 14px; margin:0; font-size:12px; line-height:1.5; }
+.bible-wiki-fields dt { color:var(--muted); }
+.bible-wiki-fields dd { min-width:0; margin:0; color:var(--text); overflow-wrap:anywhere; }
+.bible-wiki-fields code,.bible-wiki code { color:var(--accent); overflow-wrap:anywhere; }
+.bible-wiki-fields ul { margin:0; padding-left:18px; }
+.bible-wiki-section { display:grid; gap:8px; padding-top:13px; border-top:1px solid var(--line); }
+.bible-wiki-section h3 { margin:0; color:var(--text); font-size:14px; }
+.bible-wiki-section>p { margin:0; color:var(--muted); font-size:12px; line-height:1.5; }
+.bible-wiki-section>span { color:var(--muted); font-size:11px; }
+.bible-wiki-note,.bible-wiki-relation { display:grid; gap:7px; padding:12px; border:1px solid var(--line); border-radius:7px; background:var(--panel-2); }
+.bible-wiki-note p,.bible-wiki-relation p { margin:0; color:var(--text); font-size:12px; line-height:1.5; overflow-wrap:anywhere; }
+.bible-wiki-note small,.bible-wiki-relation small { color:var(--muted); font-size:10px; }
+.bible-wiki-relations { display:grid; gap:9px; }
+.bible-wiki-relation-title { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.bible-wiki-relation-title strong { color:var(--text); font-size:12px; }
+.bible-wiki-history-trigger { justify-self:start; }
+.bible-wiki-history-trigger,.bible-wiki-relation-history .text-button { display:inline-flex; align-items:center; justify-content:center; min-height:34px; padding:7px 10px; border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line)); border-radius:6px; background:var(--panel); color:var(--text); font:inherit; font-size:11px; line-height:1.25; cursor:pointer; }
+.bible-wiki-history-trigger:hover,.bible-wiki-relation-history .text-button:hover { border-color:var(--accent); background:color-mix(in srgb,var(--accent) 10%,var(--panel)); }
+.bible-wiki-history-trigger:focus-visible,.bible-wiki-relation-history .text-button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.bible-wiki-history-trigger:disabled,.bible-wiki-relation-history .text-button:disabled { opacity:.55; cursor:not-allowed; }
+.bible-wiki-relation-history { display:grid; gap:8px; padding:11px; border:1px solid color-mix(in srgb,var(--accent) 48%,var(--line)); border-radius:7px; background:color-mix(in srgb,var(--accent) 5%,var(--panel)); }
+.bible-wiki-relation-history h4,.bible-wiki-relation-history p { margin:0; }
+.bible-wiki-relation-history h4 { color:var(--text); font-size:12px; }
+.bible-wiki-relation-history>p { color:var(--muted); font-size:11px; line-height:1.5; }
+.bible-wiki-relation-history ol { display:grid; gap:7px; margin:0; padding-left:22px; }
+.bible-wiki-relation-history li { display:grid; gap:3px; color:var(--muted); font-size:11px; line-height:1.45; overflow-wrap:anywhere; }
+.bible-wiki-relation-history li strong { color:var(--text); }
+.bible-wiki-relation-history li p { color:var(--text); }
+.bible-wiki-direction { color:var(--muted)!important; }
+.bible-wiki-relation .text-button { justify-self:start; }
+.bible-wiki-section-heading,.bible-wiki-article-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+.bible-wiki-article-section { display:grid; gap:10px; padding:16px; border:1px solid var(--line); border-radius:8px; background:var(--panel-2); }
+.bible-wiki-article-heading h4 { margin:0; color:var(--text); font-size:16px; }
+.bible-wiki-article-heading small { color:var(--muted); font-size:10px; }
+.bible-wiki-article-content { margin:0; color:var(--text); font-size:14px; line-height:1.75; white-space:pre-wrap; overflow-wrap:anywhere; }
+.bible-wiki-section-actions,.bible-wiki-section-editor { display:grid; gap:9px; }
+.bible-wiki-section-actions { grid-auto-flow:column; grid-auto-columns:max-content; justify-content:start; }
+.bible-wiki-section-editor label { display:grid; gap:6px; color:var(--text); font-size:12px; }
+.bible-wiki-section-editor textarea { resize:vertical; min-height:180px; line-height:1.6; }
+.bible-wiki-view-tabs { display:flex; flex-wrap:wrap; gap:7px; padding-bottom:10px; border-bottom:1px solid var(--line); }
+.bible-wiki-view-tabs button { display:inline-flex; align-items:center; justify-content:center; min-height:36px; padding:7px 12px; border:1px solid var(--line); border-radius:7px; background:var(--panel-2); color:var(--muted); font:inherit; font-size:12px; line-height:1.25; cursor:pointer; transition:background-color .15s,border-color .15s,color .15s; }
+.bible-wiki-view-tabs button:hover { border-color:color-mix(in srgb,var(--accent) 55%,var(--line)); color:var(--text); }
+.bible-wiki-view-tabs button.is-active { border-color:var(--accent); background:color-mix(in srgb,var(--accent) 17%,var(--panel-2)); color:var(--text); box-shadow:inset 0 -2px 0 var(--accent); }
+.bible-wiki-view-tabs button:focus-visible,.bible-wiki-graph-node:focus-visible,.bible-wiki-graph-edge-button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.bible-wiki-view-tabs button:disabled { opacity:.55; cursor:not-allowed; }
+.bible-wiki-graph-toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:12px; color:var(--muted); font-size:12px; }
+.bible-wiki-graph-toolbar strong { color:var(--text); }
+.bible-wiki-graph-view { display:grid; gap:14px; min-width:0; }
+.bible-wiki-graph-intro { margin:0; color:var(--muted); font-size:12px; line-height:1.5; }
+.bible-wiki-graph-canvas { position:relative; width:100%; min-width:0; height:clamp(340px,48vh,540px); overflow:hidden; border:1px solid var(--line); border-radius:9px; background:radial-gradient(ellipse at center,color-mix(in srgb,var(--accent) 7%,var(--panel)) 0%,var(--panel) 66%); }
+.bible-wiki-graph-lines { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.bible-wiki-graph-lines path { fill:none; stroke:color-mix(in srgb,var(--accent) 54%,var(--muted)); stroke-width:2.2; vector-effect:non-scaling-stroke; }
+.bible-wiki-graph-lines marker path { fill:var(--accent); stroke:none; }
+.bible-wiki-graph-lines g.is-selected path { stroke:var(--accent); stroke-width:3.2; }
+.bible-wiki-graph-lines text { fill:var(--text); stroke:var(--panel); stroke-width:4px; stroke-linejoin:round; paint-order:stroke; font:600 13px system-ui,sans-serif; text-anchor:middle; }
+.bible-wiki-graph-node { position:absolute; z-index:1; display:grid; gap:4px; width:max-content; max-width:min(176px,24%); min-width:112px; padding:11px 13px; transform:translate(-50%,-50%); border:1px solid color-mix(in srgb,var(--accent) 55%,var(--line)); border-radius:10px; background:var(--panel-2); color:var(--text); text-align:center; box-shadow:0 5px 18px #0005; overflow-wrap:anywhere; }
+button.bible-wiki-graph-node { cursor:pointer; }
+button.bible-wiki-graph-node:hover { border-color:var(--accent); background:color-mix(in srgb,var(--accent) 13%,var(--panel-2)); }
+.bible-wiki-graph-node strong { font-size:12px; line-height:1.35; }
+.bible-wiki-graph-node small { color:var(--muted); font-size:10px; line-height:1.3; }
+.bible-wiki-graph-node.is-central { min-width:142px; border-color:var(--accent); background:color-mix(in srgb,var(--accent) 19%,var(--panel-2)); }
+.bible-wiki-graph-node.is-unavailable { border-style:dashed; color:var(--muted); }
+.bible-wiki-graph-relations { display:grid; gap:9px; }
+.bible-wiki-graph-relations h4 { margin:0; color:var(--text); font-size:13px; }
+.bible-wiki-graph-relation { display:grid; gap:6px; padding:12px; border:1px solid var(--line); border-radius:8px; background:var(--panel-2); }
+.bible-wiki-graph-relation.is-selected { border-color:var(--accent); box-shadow:inset 3px 0 0 var(--accent); }
+.bible-wiki-graph-edge-button { justify-self:start; padding:0; border:0; background:transparent; color:var(--accent); font:inherit; font-weight:600; font-size:12px; text-align:left; cursor:pointer; }
+.bible-wiki-graph-relation p { margin:0; color:var(--text); font-size:12px; line-height:1.5; overflow-wrap:anywhere; }
+.bible-wiki-graph-relation small { color:var(--muted); font-size:11px; line-height:1.45; overflow-wrap:anywhere; }
+.bible-wiki-graph-warning { color:var(--warning,#e7b768)!important; }
+.bible-wiki-family-view { display:grid; gap:14px; min-width:0; }
+.bible-wiki-family-scroll { max-width:100%; max-height:min(68vh,680px); overflow:auto; border:1px solid var(--line); border-radius:9px; background:radial-gradient(ellipse at center,color-mix(in srgb,var(--accent) 7%,var(--panel)) 0%,var(--panel) 66%); }
+.bible-wiki-family-canvas { position:relative; min-width:100%; min-height:100%; }
+.bible-wiki-family-lines { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.bible-wiki-family-lines path { fill:none; stroke:color-mix(in srgb,var(--accent) 62%,var(--muted)); stroke-width:2.5; vector-effect:non-scaling-stroke; }
+.bible-wiki-family-lines marker path { fill:var(--accent); stroke:none; }
+.bible-wiki-family-lines .family-edge-sibling path { stroke-dasharray:8 5; }
+.bible-wiki-family-lines .family-edge-partnership path { stroke-dasharray:11 4 2 4; }
+.bible-wiki-family-lines text { fill:var(--text); stroke:var(--panel); stroke-width:4px; stroke-linejoin:round; paint-order:stroke; font:600 13px system-ui,sans-serif; text-anchor:middle; }
+.family-tree-node { left:0; top:0; transform:translate(-50%,-50%); }
+.bible-wiki-family-notes { display:grid; gap:8px; padding:12px; border:1px solid var(--line); border-radius:8px; background:var(--panel-2); }
+.bible-wiki-family-notes h4,.bible-wiki-family-notes p { margin:0; }
+.bible-wiki-family-notes p { display:grid; gap:4px; font-size:12px; line-height:1.5; }
+.identity-genealogy-editor { display:grid; gap:8px; flex-basis:100%; padding:10px; border:1px solid var(--line); border-radius:7px; background:var(--panel); }
+.identity-genealogy-editor label { display:grid; gap:5px; }
+@media(max-width:650px) { .bible-wiki-graph-canvas { height:430px; } .bible-wiki-graph-node { max-width:28%; min-width:86px; padding:8px 7px; } .bible-wiki-graph-node strong { font-size:10px; } .bible-wiki-graph-node small { font-size:9px; } .bible-wiki-graph-lines text { font-size:11px; } }
+@media(max-width:850px) { .bible-wiki-layout { grid-template-columns:minmax(190px,.7fr) minmax(0,1.3fr); } }
+@media(max-width:650px) { .bible-wiki-filters,.bible-wiki-layout { grid-template-columns:minmax(0,1fr); } .bible-wiki-list { grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); max-height:260px; } .bible-wiki-card-heading { flex-direction:column; } .bible-wiki-fields { grid-template-columns:1fr; gap:5px; } .bible-wiki-fields dd { margin-bottom:8px; } }
+@media(max-width:520px) { .bible-wiki-section-heading,.bible-wiki-article-heading { flex-direction:column; } .bible-wiki-section-actions { grid-auto-flow:row; grid-auto-columns:auto; justify-content:start; } }
+.bible-timeline{display:grid;gap:.85rem;min-width:0}.bible-timeline-heading,.bible-timeline-detail-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}.bible-timeline-heading h2{margin:.15rem 0}.bible-timeline-heading p{margin:.25rem 0 0;color:var(--muted);font-size:12px}.bible-timeline-toolbar{position:relative;display:flex;flex-wrap:wrap;align-items:end;gap:8px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}.bible-timeline-search{display:grid;flex:1 1 240px;gap:4px;color:var(--muted);font-size:11px}.bible-timeline-search input{width:100%;min-width:0}.bible-timeline-tool-button{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:7px 11px;border:1px solid var(--line);border-radius:7px;background:var(--panel-2);color:var(--text);font:inherit;font-size:12px;line-height:1.25;white-space:nowrap;cursor:pointer}.bible-timeline-tool-button:hover{border-color:color-mix(in srgb,var(--accent) 62%,var(--line));background:color-mix(in srgb,var(--accent) 9%,var(--panel-2))}.bible-timeline-tool-button:focus-visible,.bible-timeline-sort-menu button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.bible-timeline-filter,.bible-timeline-sort{position:relative;display:grid;gap:5px}.bible-timeline-filter>label{position:absolute;z-index:4;top:calc(100% + 7px);right:0;display:grid;min-width:230px;gap:5px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text);box-shadow:0 10px 28px #0005;font-size:11px}.bible-timeline-sort-menu{position:absolute;z-index:5;top:calc(100% + 7px);right:0;display:grid;width:min(290px,calc(100vw - 32px));gap:8px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);box-shadow:0 12px 32px #0007}.bible-timeline-sort-menu fieldset{display:grid;gap:3px;margin:0;padding:7px;border:1px solid var(--line);border-radius:6px}.bible-timeline-sort-menu legend{padding:0 4px;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.06em}.bible-timeline-sort-menu button{min-height:34px;padding:6px 8px;border:1px solid transparent;border-radius:5px;background:transparent;color:var(--text);font:inherit;font-size:12px;text-align:left;cursor:pointer}.bible-timeline-sort-menu button:hover{background:var(--panel-2)}.bible-timeline-sort-menu button[aria-pressed="true"]{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--accent) 13%,var(--panel-2));color:var(--text)}.bible-timeline-scope,.bible-timeline-count{flex:1 1 100%;margin:0;color:var(--muted);font-size:11px}.bible-timeline-count{flex-basis:auto;text-align:right}.bible-timeline-layout{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.6fr);gap:.85rem;min-height:300px}.bible-timeline-list{display:grid;align-content:start;gap:.35rem;overflow:auto;max-height:60vh;padding:.5rem}.bible-timeline-list button{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.15rem .5rem;text-align:left;padding:.65rem;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--text);font:inherit;font-size:12px;cursor:pointer}.bible-timeline-list button:hover{background:var(--panel-2)}.bible-timeline-list button.is-selected{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 11%,var(--panel-2))}.bible-timeline-list button>span{grid-row:span 2;color:var(--accent)}.bible-timeline-list small{color:var(--muted)}.bible-timeline-detail{padding:1rem}.bible-timeline-detail dl{display:grid;grid-template-columns:minmax(120px,.5fr) 1fr;gap:.4rem .8rem}.bible-timeline-detail dt{color:var(--muted)}.bible-timeline-detail dd{margin:0}.bible-timeline-detail .text-button{min-height:34px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--panel-2);color:var(--text);font:inherit;font-size:11px;cursor:pointer}.bible-timeline-detail .text-button:hover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--panel-2))}.bible-timeline-detail .text-button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.bible-timeline-editor{display:grid;gap:.9rem;padding:1rem}.bible-timeline-editor>label,.bible-timeline-fields>label{display:grid;gap:.35rem}.bible-timeline-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.bible-timeline-editor fieldset{border:1px solid var(--line);border-radius:8px}.bible-timeline-identities{display:flex;flex-wrap:wrap;gap:.6rem 1rem;max-height:160px;overflow:auto}.bible-timeline-identities label{display:flex;align-items:center;gap:.4rem}@media(max-width:760px){.bible-timeline-layout{grid-template-columns:1fr}.bible-timeline-list{max-height:32vh}.bible-timeline-fields{grid-template-columns:1fr}.bible-timeline-heading{align-items:flex-start;flex-direction:column}.bible-timeline-toolbar{align-items:stretch}.bible-timeline-search{flex-basis:100%}.bible-timeline-toolbar>.primary-button{width:100%}.bible-timeline-count{text-align:left}.bible-timeline-filter>label{left:0;right:auto}.bible-timeline-sort-menu{left:auto;right:0}}
+
+.bible-wiki-content-header { display:flex; min-width:0; align-items:center; justify-content:space-between; gap:20px; padding:2px 0 4px; }
+.bible-wiki-content-header h2,.bible-timeline-heading h2 { margin:0; color:var(--text); font-size:22px; line-height:1.25; }
+.bible-wiki-content-header p { margin:5px 0 0; color:var(--muted); font-size:13px; line-height:1.45; }
+.bible-wiki-content-actions { display:flex; min-width:0; align-items:center; justify-content:flex-end; gap:10px; }
+.bible-wiki .bible-wiki-view-select { display:flex; min-width:0; align-items:center; gap:8px; color:var(--muted); font-size:13px; white-space:nowrap; }
+.bible-wiki-view-select .studio-form-control { width:auto; min-width:180px; min-height:38px; padding:7px 30px 7px 10px; font-size:13px; }
+.bible-wiki-content-actions>.secondary-button,.bible-wiki-content-actions>.primary-button { min-height:38px; padding:7px 12px; font-size:13px; white-space:nowrap; }
+.bible-timeline-heading { align-items:center; }
+.bible-timeline-heading-copy { min-width:0; }
+.bible-timeline-heading .bible-timeline-heading-copy>p { margin:5px 0 0; color:var(--muted); font-size:13px; line-height:1.45; }
+.bible-timeline-heading .bible-timeline-heading-copy>.bible-timeline-editorial-note { font-size:12px; }
+.bible-timeline-heading .bible-timeline-editorial-note strong { color:var(--text); font-weight:600; }
+@media(max-width:760px) {
+  .bible-view-navigation { gap:18px; }
+  .bible-view-navigation>button { font-size:14px; }
+  .bible-wiki-content-header { align-items:flex-start; flex-direction:column; gap:12px; }
+  .bible-wiki-content-actions { width:100%; flex-wrap:wrap; justify-content:flex-start; }
+  .bible-wiki .bible-wiki-view-select { flex:1 1 210px; }
+  .bible-wiki-view-select .studio-form-control { flex:1; min-width:0; }
+  .bible-timeline-heading { align-items:flex-start; flex-direction:column; }
+  .bible-timeline-heading .bible-wiki-content-actions { justify-content:flex-start; }
+  .bible-timeline-heading .bible-wiki-view-select { flex:1 1 210px; }
+  .bible-timeline-toolbar>.primary-button { width:auto; }
+}

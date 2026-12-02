@@ -1,0 +1,12 @@
+{
+  "project_name": "Fixture Narrative",
+  "project_root_strategy": "RELATIVE",
+  "schema_version": "1.0",
+  "canon_manifest": "canon/manifest.json",
+  "asset_registry": "assets/registry.json",
+  "episodes_root": "episodes",
+  "opening_root": "opening",
+  "audio_root": "audio",
+  "archive_root": "archive",
+  "created_at": "2026-01-01"
+}

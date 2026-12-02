@@ -1,0 +1,1 @@
+export class NarrativeProviderCallError extends Error{constructor(readonly code:"TRANSIENT"|"PROVIDER_REJECTED"|"INVALID_RESPONSE"|"TIMEOUT"|"NETWORK",message:string){super(message);this.name="NarrativeProviderCallError";}}

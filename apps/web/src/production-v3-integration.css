@@ -1,0 +1,95 @@
+.page-scroll:has(.production-v3-embedded) {
+  width: 100%;
+  max-width: none;
+  height: calc(100dvh - 59px);
+  min-height: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+.production-v3-embedded,
+.production-v3-embedded > .pv3-root.is-embedded {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.pv3-root.is-embedded {
+  height: 100%;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+.pv3-root.is-embedded > .pv3-sidebar,
+.pv3-root.is-embedded > .pv3-main > .pv3-topbar,
+.pv3-root.is-embedded .pv3-toolbar-title h1 {
+  display: none;
+}
+
+.pv3-root.is-embedded .pv3-main {
+  min-width: 0;
+  min-height: 0;
+}
+
+.pv3-root.is-embedded .pv3-workspace {
+  padding: 12px 18px;
+}
+
+.pv3-root.is-embedded .pv3-toolbar {
+  align-items: center;
+  min-height: 48px;
+}
+
+.pv3-root.is-embedded .pv3-toolbar-title p {
+  margin-top: 2px;
+}
+
+.pv3-root.is-embedded .pv3-draft-status {
+  max-width: 220px;
+  white-space: normal;
+}
+
+.production-v2-backup-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel);
+}
+
+.production-v2-backup-bar > span {
+  display: grid;
+  gap: 2px;
+}
+
+.production-v2-backup-bar small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  .page-scroll:has(.production-v3-embedded) {
+    height: calc(100dvh - 134px);
+    min-height: 500px;
+    padding: 0;
+  }
+
+  .pv3-root.is-embedded .pv3-workspace {
+    padding: 8px;
+  }
+
+  .pv3-root.is-embedded .pv3-toolbar-title {
+    display: none;
+  }
+
+  .pv3-root.is-embedded .pv3-toolbar-actions {
+    margin: 0;
+  }
+}

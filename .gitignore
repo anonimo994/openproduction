@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local runtime configuration and credentials
+.env
+.env.*
+!.env.example

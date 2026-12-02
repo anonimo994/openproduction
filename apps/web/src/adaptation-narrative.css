@@ -1,0 +1,15 @@
+.adaptation-scene-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.adaptation-screenplay { grid-column: 1 / -1; display: grid; gap: 12px; min-width: 0; margin-top: 4px; padding: 16px; border: 1px solid var(--line); border-radius: 7px; background: var(--panel-2); }
+.adaptation-screenplay-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.adaptation-screenplay-heading h3 { margin: 5px 0 0; color: var(--text); font: 600 16px Manrope, sans-serif; }
+.adaptation-screenplay > label,.adaptation-screenplay-block > label { display: grid; gap: 5px; min-width: 0; color: var(--muted); font-size: 11px; }
+.adaptation-screenplay input,.adaptation-screenplay textarea,.adaptation-screenplay select { width: 100%; min-width: 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 5px; background: var(--panel); color: var(--text); font: inherit; }
+.adaptation-screenplay textarea { min-height: 68px; resize: vertical; }
+.adaptation-screenplay input:focus-visible,.adaptation-screenplay textarea:focus-visible,.adaptation-screenplay select:focus-visible { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: 2px; }
+.adaptation-screenplay :disabled { opacity: .55; cursor: not-allowed; }
+.adaptation-screenplay-origin { margin: 0; color: var(--muted); font-size: 11px; }
+.adaptation-screenplay-block { display: grid; grid-template-columns: minmax(130px,.32fr) minmax(0,1fr) auto; align-items: end; gap: 9px; padding-top: 10px; border-top: 1px solid var(--line); }
+.adaptation-screenplay-add,.adaptation-screenplay-save { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.adaptation-screenplay-save { justify-content: space-between; padding-top: 10px; border-top: 1px solid var(--line); }
+.adaptation-screenplay-save > span { color: var(--muted); font-size: 11px; }
+@media (max-width: 700px) { .adaptation-screenplay-block { grid-template-columns: minmax(0,1fr); } .adaptation-screenplay-heading { align-items: flex-start; } }

@@ -1,0 +1,4 @@
+{
+  "asset_aliases": { "CHAR_SAMPLE": ["SAMPLE_HERO"] },
+  "voice_assets": { "VOICE_SAMPLE": { "scope": "FORM_HUMAN", "status": "PROVISIONAL" } }
+}

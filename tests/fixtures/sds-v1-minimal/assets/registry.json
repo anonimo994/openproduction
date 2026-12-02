@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "provider_agnostic": true,
+  "assets": [
+    {
+      "asset_id": "CHAR_SAMPLE",
+      "display_name": "Sample Character",
+      "type": "CHARACTER",
+      "canonical_status": "ACTIVE_REFERENCE",
+      "local_path": "assets/sample.png",
+      "aliases": ["SAMPLE_HERO"],
+      "forms": [],
+      "variants": [],
+      "references": [],
+      "voice_asset": null,
+      "provider_provenance": [],
+      "source_hash": {}
+    },
+    {
+      "asset_id": "VOICE_SAMPLE",
+      "display_name": "Sample Voice",
+      "type": "VOICE_ASSET",
+      "canonical_status": "PROVISIONAL",
+      "local_path": "",
+      "aliases": [],
+      "forms": [],
+      "variants": [],
+      "references": [],
+      "voice_asset": { "scope": "FORM_HUMAN", "status": "PROVISIONAL" },
+      "provider_provenance": [],
+      "source_hash": {}
+    }
+  ]
+}

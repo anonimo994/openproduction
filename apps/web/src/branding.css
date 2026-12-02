@@ -1,0 +1,192 @@
+:root {
+  --bg: #111318;
+  --panel: #191b21;
+  --panel-2: #20232b;
+  --line: #30343d;
+  --muted: #9da2ad;
+  --faint: #747a86;
+  --text: #e9eaf0;
+  --accent: #8B2CF5;
+  --accent-ink: #F6F4FA;
+  --success: #C9B5FA;
+  --warning: #E4C98D;
+  --error: #E69A9A;
+  --scrollbar-track: #17151d;
+  --scrollbar-thumb: #756487;
+  --scrollbar-thumb-hover: #9a80b2;
+  --scrollbar-thumb-active: #c9b5fa;
+  --scrollbar-size: 8px;
+  --scrollbar-radius: 8px;
+  color: var(--text);
+  background: var(--bg);
+}
+
+body { background: var(--bg); color: var(--text); }
+.brand { display: flex; align-items: center; gap: 9px; min-height: 42px; text-decoration: none; color: inherit; }
+.brand-logo-symbol { display: block; width: 34px; height: 34px; object-fit: contain; flex: none; }
+.brand-copy { display: flex; flex-direction: column; min-width: 0; line-height: 1.05; }
+.brand-copy strong { font-size: 14px; letter-spacing: .14em; color: var(--text); font-weight: 700; }
+.brand-copy small { margin-top: 3px; font-size: 9px; letter-spacing: .32em; color: var(--muted); font-weight: 500; }
+.rail-collapsed .brand-copy { display: none; }
+.rail .brand { min-height: 42px; padding-bottom: 24px; }
+.boot-brand-symbol { width: 48px; height: 48px; object-fit: contain; }
+.open-top .brand { align-items: center; }
+.open-top .brand-logo-full { display: block; height: 60px; width: auto; max-width: 160px; object-fit: contain; aspect-ratio: 1583 / 994; }
+.open-screen { background: radial-gradient(ellipse at 77% 45%, #24202e88, transparent 42%), radial-gradient(ellipse at 4% 93%, #1b1d23, transparent 34%), #111318; }
+.recent-projects, .create-project-form { border-color: #30343d; background: #191b21; }
+.recent-project h2, .create-project-form h2 { color: #e9eaf0; }
+.launcher-actions .secondary-button, .secondary-button { border-color: #3a3e49; background: #20232b; color: #dfe1e8; }
+.launcher-actions .secondary-button:hover, .secondary-button:hover:not(:disabled) { border-color: #68518b; background: #292633; }
+.rail { background: #15171d; border-color: #30343d; }
+.rail-collapsed .nav-count { display: none !important; }
+.nav-item.selected { border-color: #59467a; background: #24222c; color: #c9b5fa; }
+.nav-icon, .nav-item.selected .nav-icon { color: #c9b5fa; }
+.local-indicator, .mode-chip, .format-badge, .readonly-tag { border-color: #393d48; }
+.primary-button, .open-button { border-color: #8B2CF5; background: #8B2CF5; color: #fff; }
+.primary-button:hover, .open-button:hover { background: #7621d6; }
+
+/* Modal de modo de apertura — Paleta Vertoria oficial (Graphite / Plum / Violet / Soft White) */
+.open-mode-backdrop {
+  background: rgba(10, 11, 14, 0.82) !important;
+  backdrop-filter: blur(8px);
+}
+.open-mode-dialog {
+  background: #191b21 !important;
+  border: 1px solid #343844 !important;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75) !important;
+  border-radius: 12px !important;
+}
+.open-mode-dialog h2 {
+  color: #e9eaf0 !important;
+}
+.open-mode-dialog > strong {
+  color: #e9eaf0 !important;
+}
+.open-mode-path {
+  color: #9da2ad !important;
+}
+.open-mode-dialog p {
+  color: #c4c8d4 !important;
+}
+.mode-choice {
+  border: 1px solid #343844 !important;
+  border-radius: 8px !important;
+  background: #20232b !important;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.mode-choice:hover:not(:disabled) {
+  border-color: #8B2CF5 !important;
+  background: #262233 !important;
+}
+.mode-choice:focus-visible {
+  outline: 2px solid #8B2CF5 !important;
+  outline-offset: 2px;
+  border-color: #8B2CF5 !important;
+}
+.mode-choice strong {
+  color: #f0f1f7 !important;
+}
+.mode-choice small {
+  color: #9da2ad !important;
+}
+.dialog-cancel {
+  color: #C9B5FA !important;
+}
+.dialog-cancel:hover {
+  color: #e2d7fc !important;
+}
+
+/* Acciones de proyecto en el sidebar (expandido y colapsado) */
+.rail-project-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+}
+.rail-project-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #343844;
+  border-radius: 6px;
+  background: #1c1f26;
+  color: #c9b5fa;
+  font-size: 11px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.rail-project-button:hover {
+  background: #24202e;
+  border-color: #8B2CF5;
+  color: #f6f4fa;
+}
+.rail-project-icon {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  color: #8B2CF5;
+}
+.rail-project-button:hover .rail-project-icon {
+  color: #c9b5fa;
+}
+.rail-collapsed .rail-project {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 0 8px;
+}
+.rail-collapsed .rail-project-actions {
+  align-items: center;
+  margin-top: 10px;
+  padding: 0;
+}
+.rail-collapsed .rail-project-button {
+  position: relative;
+  justify-content: center;
+  width: 44px;
+  height: 40px;
+  padding: 0;
+  font-size: 0;
+}
+.rail-collapsed .rail-project-label {
+  display: none;
+}
+.rail-collapsed .rail-project-button .rail-project-icon {
+  width: 16px;
+  height: 16px;
+}
+.rail-collapsed .rail-project-button:hover .nav-tooltip,
+.rail-collapsed .rail-project-button:focus-visible .nav-tooltip {
+  display: block;
+}
+
+.pv3-root {
+  --pv3-bg: #111318;
+  --pv3-surface: #191b21;
+  --pv3-raised: #22252d;
+  --pv3-line: #343844;
+  --pv3-text: #e9eaf0;
+  --pv3-muted: #a4a8b2;
+  --pv3-lavender: #c9b5fa;
+  --pv3-accent: #8B2CF5;
+  --pv3-deep: #6420B5;
+  --pv3-purple: var(--pv3-accent);
+  --pv3-glow: var(--pv3-lavender);
+  background: var(--pv3-bg);
+}
+.pv3-logo-image { display: block; width: 34px; height: 34px; object-fit: contain; flex: none; }
+.pv3-brand { gap: 8px; }
+.pv3-brand > span small { color: var(--pv3-muted); }
+.pv3-reference-search { flex: none; margin: 10px 13px 0; }
+.pv3-reference-search input { min-height: 36px; }
+.pv3-resource-image img, .pv3-explorer-card img, .pv3-selected-frame img, .pv3-ref-chip img { object-fit: contain; }
+.pv3-thumb-badge { top: auto; bottom: 5px; }
+.pv3-resource.is-selected, .pv3-explorer-card.is-selected { border-color: var(--pv3-accent); box-shadow: inset 0 0 0 1px var(--pv3-accent); }
+.pv3-nav-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pv3-sidebar:not(.is-expanded) .pv3-nav-item[data-tooltip]:hover::after,
+.pv3-sidebar:not(.is-expanded) .pv3-nav-item[data-tooltip]:focus-visible::after { position: absolute; z-index: 70; left: calc(100% + 8px); padding: 7px 9px; border: 1px solid var(--pv3-line); border-radius: 5px; background: var(--pv3-raised); color: var(--pv3-text); content: attr(data-tooltip); white-space: nowrap; box-shadow: 0 6px 20px #0008; }

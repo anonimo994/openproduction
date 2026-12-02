@@ -1,0 +1,115 @@
+@import "./production-v3c.css";
+
+/* V3.3.1: library columns follow the resizable panel's own inline size. */
+.pv3-root .pv3-resource-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 148px), 1fr));
+  min-width: 0;
+}
+.pv3-root .pv3-resource { min-width: 0; }
+.pv3-root .pv3-resource-image {
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+.pv3-root .pv3-resource-image img { object-fit: contain; object-position: center; }
+.pv3-root .pv3-resource strong {
+  min-height: 2.6em;
+  overflow: hidden;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.pv3-root .pv3-resource:focus-visible { position: relative; z-index: 1; }
+
+/* Keep internal scroll surfaces visually consistent without hiding their tracks. */
+.pv3-root .pv3-library-scroll,
+.pv3-root .pv3-inspector-scroll,
+.pv3-root .pv3-results-content,
+.pv3-root .pv3-explorer-grid {
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  scrollbar-width: thin;
+}
+.pv3-root .pv3-library-scroll::-webkit-scrollbar,
+.pv3-root .pv3-inspector-scroll::-webkit-scrollbar,
+.pv3-root .pv3-results-content::-webkit-scrollbar,
+.pv3-root .pv3-explorer-grid::-webkit-scrollbar { width: var(--scrollbar-size); height: var(--scrollbar-size); }
+.pv3-root .pv3-library-scroll::-webkit-scrollbar-track,
+.pv3-root .pv3-inspector-scroll::-webkit-scrollbar-track,
+.pv3-root .pv3-results-content::-webkit-scrollbar-track,
+.pv3-root .pv3-explorer-grid::-webkit-scrollbar-track { border-radius: 8px; background: var(--scrollbar-track); }
+.pv3-root .pv3-library-scroll::-webkit-scrollbar-thumb,
+.pv3-root .pv3-inspector-scroll::-webkit-scrollbar-thumb,
+.pv3-root .pv3-results-content::-webkit-scrollbar-thumb,
+.pv3-root .pv3-explorer-grid::-webkit-scrollbar-thumb { border: 2px solid var(--scrollbar-track); border-radius: 8px; background: var(--scrollbar-thumb); }
+.pv3-root .pv3-library-scroll::-webkit-scrollbar-thumb:hover,
+.pv3-root .pv3-inspector-scroll::-webkit-scrollbar-thumb:hover,
+.pv3-root .pv3-results-content::-webkit-scrollbar-thumb:hover,
+.pv3-root .pv3-explorer-grid::-webkit-scrollbar-thumb:hover { background: var(--scrollbar-thumb-hover); }
+
+/* Original files are resolved only through the existing hash-verified project inventory. */
+.pv3-root .pv3-thumb-placeholder { display: grid; width: 100%; height: 100%; min-height: 40px; place-content: center; padding: 6px; color: #a9a0b7; font-size: 9px; line-height: 1.35; text-align: center; overflow-wrap: anywhere; }
+
+/* V3.2D: the portrait preset gives the player the full available panel height. */
+@media (min-width: 1101px) {
+  .pv3-root .pv3-topbar { flex-basis: 46px; }
+  .pv3-root .pv3-workspace { gap: 6px; padding: 10px 14px; }
+  .pv3-root .pv3-toolbar { min-height: 50px; }
+  .pv3-root .pv3-toolbar h1 { font-size: 24px; }
+  .pv3-root .pv3-panel-head { min-height: 45px; padding: 6px 12px; }
+  .pv3-root .pv3-viewer-foot { min-height: 34px; padding: 4px 10px; }
+  .pv3-root[data-aspect="9:16"] .pv3-panels {
+    grid-template-columns: minmax(260px, 35fr) minmax(320px, 27fr) minmax(360px, 38fr);
+  }
+  .pv3-root[data-aspect="9:16"] .pv3-library { grid-column: 1; grid-row: 1; }
+  .pv3-root[data-aspect="9:16"] .pv3-inspector { grid-column: 2; grid-row: 1; }
+  .pv3-root[data-aspect="9:16"] .pv3-viewer { grid-column: 3; grid-row: 1; }
+  .pv3-root[data-aspect="16:9"] .pv3-library { grid-column: 1; grid-row: 1; }
+  .pv3-root[data-aspect="16:9"] .pv3-viewer { grid-column: 2; grid-row: 1; }
+  .pv3-root[data-aspect="16:9"] .pv3-inspector { grid-column: 3; grid-row: 1; }
+  .pv3-root .pv3-panels { gap: 0; }
+  .pv3-root[data-aspect] .pv3-library { grid-column: 1; grid-row: 1; }
+  .pv3-root[data-aspect] .pv3-panel-separator-first { grid-column: 2; grid-row: 1; }
+  .pv3-root[data-aspect] .pv3-panel-separator-second { grid-column: 4; grid-row: 1; }
+  .pv3-root[data-aspect="9:16"] .pv3-inspector { grid-column: 3; grid-row: 1; }
+  .pv3-root[data-aspect="9:16"] .pv3-viewer { grid-column: 5; grid-row: 1; }
+  .pv3-root[data-aspect="16:9"] .pv3-viewer { grid-column: 3; grid-row: 1; }
+  .pv3-root[data-aspect="16:9"] .pv3-inspector { grid-column: 5; grid-row: 1; }
+}
+
+.pv3-panel-separator { position: relative; z-index: 1; min-width: 8px; cursor: col-resize; touch-action: none; }
+.pv3-panel-separator::after { content: ""; position: absolute; top: 12px; bottom: 12px; left: 3px; width: 2px; border-radius: 2px; background: #544468; }
+.pv3-panel-separator:hover::after, .pv3-panel-separator.is-dragging::after, .pv3-panel-separator:focus-visible::after { background: #c393ff; }
+.pv3-panel-separator:focus-visible, .pv3-results-separator:focus-visible { outline: 2px solid #c393ff; outline-offset: -1px; }
+.pv3-panel-separator.is-dragging { background: #5b3c7733; }
+.pv3-results.is-open { display: flex; flex-direction: column; min-height: 107px; }
+.pv3-results.is-open .pv3-results-head { flex: none; }
+.pv3-results.is-open .pv3-results-content { flex: 1; height: auto; min-height: 0; overflow: auto; }
+.pv3-results-separator { position: relative; flex: none; height: 8px; cursor: row-resize; touch-action: none; }
+.pv3-results-separator::after { content: ""; position: absolute; left: 12px; right: 12px; top: 3px; height: 2px; border-radius: 2px; background: #544468; }
+.pv3-results-separator:hover::after, .pv3-results-separator.is-dragging::after, .pv3-results-separator:focus-visible::after { background: #c393ff; }
+.pv3-results-separator.is-dragging { background: #5b3c7733; }
+.pv3-layout-reset { font-size: 10px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pv3-root .pv3-sidebar { transition: none; }
+}
+
+@media (max-width: 1100px) {
+  .pv3-root[data-aspect] .pv3-panels { grid-template-columns: minmax(0, 1.3fr) minmax(290px, 1fr) !important; }
+  .pv3-root[data-aspect] .pv3-panel { grid-column: auto; grid-row: auto; }
+  .pv3-panel-separator { display: none; }
+  .pv3-results.is-open { max-height: 150px; }
+  .pv3-results-separator { display: none; }
+}
+
+@media (max-width: 800px) {
+  .pv3-root .pv3-toolbar-actions { flex-wrap: wrap; justify-content: flex-start; }
+  .pv3-root .pv3-layout-reset { padding: 6px; }
+  .pv3-results-separator { display: none; }
+}
+
+.pv3-explorer-entry { display: grid; align-content: start; gap: 4px; min-width: 0; }
+.pv3-explorer-entry > .pv3-secondary { min-height: 28px; padding: 4px 7px; font-size: 9px; }
+.pv3-explorer-card:focus-visible,
+.pv3-explorer-entry > .pv3-secondary:focus-visible { outline: 2px solid #c393ff; outline-offset: 2px; }

@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "chapters": [
+    { "chapter_id": "CH001", "markdown_path": "canon/CH001.md", "status": "ACTIVE_CANON", "active_canon": true }
+  ],
+  "publication_copies": [
+    { "chapter_id": "CH002", "docx_path": "canon/CH002.docx", "status": "WORKING_DRAFT", "canon_status": "REVIEW_REQUIRED", "active_canon": false }
+  ]
+}

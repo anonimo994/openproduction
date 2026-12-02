@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "voices": [
+    { "asset_id": "VOICE_SAMPLE", "type": "VOICE_ASSET", "scope": "FORM_HUMAN", "status": "PROVISIONAL", "operational_path": "05_AUDIO/VOICES/VOICE_SAMPLE.wav", "provider_components": [], "duplicate_archive": [] }
+  ]
+}

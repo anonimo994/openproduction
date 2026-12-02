@@ -1,0 +1,167 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Gemini wire contract: official SDK versus Vertoria REST adapter > captures SDK enum casing and matches the live-accepted Vertoria REST request after REST normalization > sanitized final manual Gemini request 1`] = `
+{
+  "body": {
+    "contents": [
+      {
+        "parts": [
+          {
+            "text": "[REDACTED_TEXT]",
+          },
+        ],
+        "role": "user",
+      },
+    ],
+    "generationConfig": {
+      "maxOutputTokens": 4096,
+      "responseJsonSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "proposals": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "booleanValue": {
+                  "type": [
+                    "boolean",
+                    "null",
+                  ],
+                },
+                "classification": {
+                  "enum": [
+                    "EXPLICIT_CANON",
+                    "INFERRED",
+                    "AMBIGUOUS",
+                  ],
+                  "type": "string",
+                },
+                "confidence": {
+                  "maximum": 1,
+                  "minimum": 0,
+                  "type": "number",
+                },
+                "entityId": {
+                  "type": [
+                    "string",
+                    "null",
+                  ],
+                },
+                "evidenceClaims": {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "blockId": {
+                        "type": "string",
+                      },
+                      "quote": {
+                        "type": "string",
+                      },
+                      "sourceId": {
+                        "type": "string",
+                      },
+                    },
+                    "required": [
+                      "sourceId",
+                      "blockId",
+                      "quote",
+                    ],
+                    "type": "object",
+                  },
+                  "maxItems": 8,
+                  "minItems": 1,
+                  "type": "array",
+                },
+                "numberValue": {
+                  "type": [
+                    "number",
+                    "null",
+                  ],
+                },
+                "predicate": {
+                  "enum": [
+                    "AGE",
+                    "SPECIES",
+                    "OCCUPATION",
+                    "ROLE",
+                    "DESCRIPTION",
+                    "RESIDES_IN",
+                    "ORIGIN",
+                    "STATUS",
+                    "POSSESSES",
+                    "HAS_ABILITY",
+                    "MEMBER_OF",
+                    "PARENT_OF",
+                    "CHILD_OF",
+                    "SIBLING_OF",
+                    "PARTNER_OF",
+                    "CUSTOM",
+                  ],
+                  "type": "string",
+                },
+                "shortRationale": {
+                  "type": "string",
+                },
+                "subjectEntityId": {
+                  "type": "string",
+                },
+                "textValue": {
+                  "type": [
+                    "string",
+                    "null",
+                  ],
+                },
+                "valueType": {
+                  "enum": [
+                    "TEXT",
+                    "NUMBER",
+                    "BOOLEAN",
+                    "ENTITY_REFERENCE",
+                  ],
+                  "type": "string",
+                },
+              },
+              "required": [
+                "subjectEntityId",
+                "predicate",
+                "valueType",
+                "textValue",
+                "numberValue",
+                "booleanValue",
+                "entityId",
+                "classification",
+                "confidence",
+                "evidenceClaims",
+                "shortRationale",
+              ],
+              "type": "object",
+            },
+            "type": "array",
+          },
+        },
+        "required": [
+          "proposals",
+        ],
+        "type": "object",
+      },
+      "responseMimeType": "application/json",
+      "thinkingConfig": {
+        "thinkingLevel": "low",
+      },
+    },
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "[REDACTED_TEXT]",
+        },
+      ],
+    },
+  },
+  "headers": {
+    "content-type": "application/json",
+    "x-goog-api-key": "[REDACTED]",
+  },
+  "method": "POST",
+  "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent",
+}
+`;

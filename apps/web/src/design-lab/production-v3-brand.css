@@ -1,0 +1,61 @@
+.pv3-root.pv3-root {
+  --pv3-bg: #111318;
+  --pv3-surface: #191b21;
+  --pv3-raised: #22252d;
+  --pv3-line: #343844;
+  --pv3-text: #e9eaf0;
+  --pv3-muted: #a4a8b2;
+  --pv3-lavender: #c9b5fa;
+  --pv3-accent: #8B2CF5;
+  --pv3-deep: #6420B5;
+  background: var(--pv3-bg);
+  color: var(--pv3-text);
+}
+.pv3-root.pv3-root .pv3-sidebar,
+.pv3-root.pv3-root .pv3-topbar { background: var(--pv3-bg); border-color: var(--pv3-line); }
+.pv3-root .pv3-brand { gap: 9px; min-height: 44px; }
+.pv3-root .pv3-brand-copy { display: flex; flex-direction: column; min-width: 0; line-height: 1.05; }
+.pv3-root .pv3-brand-copy strong { font-size: 14px; letter-spacing: .14em; }
+.pv3-root .pv3-brand-copy small { margin-top: 3px; font-size: 9px; letter-spacing: .32em; }
+.pv3-root.pv3-root .pv3-panel,
+.pv3-root.pv3-root .pv3-results,
+.pv3-root.pv3-root .pv3-panel-head,
+.pv3-root.pv3-root .pv3-action-bar,
+.pv3-root.pv3-root .pv3-project-menu-popover { background: var(--pv3-surface); border-color: var(--pv3-line); color: var(--pv3-text); }
+.pv3-root.pv3-root .pv3-resource,
+.pv3-root.pv3-root .pv3-selected-frame,
+.pv3-root.pv3-root .pv3-ref-chip,
+.pv3-root.pv3-root .pv3-cost,
+.pv3-root.pv3-root .pv3-shot-tile,
+.pv3-root.pv3-root .pv3-result-empty,
+.pv3-root.pv3-root .pv3-project-menu summary,
+.pv3-root.pv3-root .pv3-project-menu-icon { background: var(--pv3-raised); border-color: var(--pv3-line); color: var(--pv3-text); }
+.pv3-root.pv3-root .pv3-resource.is-selected,
+.pv3-root.pv3-root .pv3-explorer-card.is-selected,
+.pv3-root.pv3-root .pv3-segment button[aria-pressed="true"],
+.pv3-root.pv3-root .pv3-mobile-tabs button[aria-pressed="true"] { border-color: var(--pv3-accent); background: #292331; color: var(--pv3-text); box-shadow: inset 0 0 0 1px var(--pv3-accent); }
+.pv3-root.pv3-root .pv3-format-chip,
+.pv3-root.pv3-root .pv3-icon-button,
+.pv3-root.pv3-root .pv3-search,
+.pv3-root.pv3-root .pv3-filter select,
+.pv3-root.pv3-root .pv3-field select,
+.pv3-root.pv3-root .pv3-field textarea { background: #15171d; border-color: var(--pv3-line); color: var(--pv3-text); }
+.pv3-root.pv3-root .pv3-viewer-stage { background: radial-gradient(circle at 50% 40%, #22242b, #111318 70%); border-color: var(--pv3-line); }
+.pv3-root.pv3-root .pv3-media-frame,
+.pv3-root.pv3-root .pv3-viewer-empty { background: #111318; }
+.pv3-root.pv3-root .pv3-resource-image { background: #20232b; }
+.pv3-root.pv3-root .pv3-resource-image img,
+.pv3-root.pv3-root .pv3-explorer-card img,
+.pv3-root.pv3-root .pv3-selected-frame img,
+.pv3-root.pv3-root .pv3-ref-chip img { object-fit: contain; }
+.pv3-root.pv3-root .pv3-kicker,
+.pv3-root.pv3-root .pv3-breadcrumb,
+.pv3-root.pv3-root .pv3-format-chip,
+.pv3-root.pv3-root .pv3-cost strong { color: var(--pv3-lavender); }
+.pv3-root.pv3-root .pv3-nav-item,
+.pv3-root.pv3-root .pv3-project-label,
+.pv3-root.pv3-root .pv3-panel-foot,
+.pv3-root.pv3-root .pv3-viewer-foot small { color: var(--pv3-muted); }
+.pv3-root.pv3-root .pv3-action-bar button,
+.pv3-root.pv3-root .pv3-primary-small { border-color: var(--pv3-accent); background: var(--pv3-accent); color: #fff; }
+.pv3-root.pv3-root .pv3-thumb-badge { background: #15131bd9; color: #fff; }
